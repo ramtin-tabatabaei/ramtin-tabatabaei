@@ -34,7 +34,6 @@ to develop and evaluate robotic systems.
 | Gaze-Guided Failure Detection | Multimodal robot failure detection using human gaze behaviour and vision-language models. |
 | [Robot Control](https://github.com/ramtin-tabatabaei/Robot_Control) | Robotic manipulation and experimental control for collaborative human–robot tasks. |
 | [Eye-Tracking Analysis](https://github.com/ramtin-tabatabaei/Analysing_Eye_tracker) | Gaze processing, feature extraction, and behavioural analysis. |
-| [Furhat-RLHF](https://github.com/ramtin-tabatabaei/Furhat-RLHF) | Social robotics and human–AI interaction. |
 
 ## Technical Skills
 
